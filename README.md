@@ -1,2 +1,2 @@
 git-avanzado
-hola
+correccion de error
